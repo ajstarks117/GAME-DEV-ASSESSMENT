@@ -1,0 +1,1 @@
+LOOK: Keep the pixels sharp and the original HUD in frame. Move from the wormhole collapse and laboratory to the purple sky, then the dark ruins. Use an original low synth ostinato, layered percussion and short impact accents. Draw the title in the game font over its dual-portal artwork. Cut only to recorded actions. Reveal the title after the combat peak.

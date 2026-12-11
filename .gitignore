@@ -1,0 +1,35 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+.vs/
+
+# IDE / tool local settings
+settings.local.json
+.claude/
+.vscode/settings.json
+docs/
+
+# Project documentation (design docs, guidelines, notes)
+*.md
+
+# Compiled / project files
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.zip
+Assets/CoplayPlan.md.meta

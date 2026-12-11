@@ -1,0 +1,33 @@
+fileFormatVersion: 2
+guid: 91ecd963380947c4a8d0ff502b13f5e9
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - ghostPrefab: {instanceID: 0}
+  - audioSource: {instanceID: 0}
+  - jumpClip: {instanceID: 0}
+  - doubleJumpClip: {instanceID: 0}
+  - dashClip: {fileID: 8300000, guid: 2e6ea1921220473439a21e9634dbbe70, type: 3}
+  - attackClip: {instanceID: 0}
+  - comboAttackClip: {instanceID: 0}
+  - rangeAttackClip: {instanceID: 0}
+  - hurtClip: {instanceID: 0}
+  - dieClip: {instanceID: 0}
+  - switchFormClip: {instanceID: 0}
+  - groundCheck: {instanceID: 0}
+  - wallCheckLeft: {instanceID: 0}
+  - wallCheckRight: {instanceID: 0}
+  - firePoint: {instanceID: 0}
+  - projectilePrefab: {instanceID: 0}
+  - meleeAttackPoint: {instanceID: 0}
+  - movementCatPrefab: {instanceID: 0}
+  - attackCatPrefab: {instanceID: 0}
+  - formUI: {instanceID: 0}
+  - doubleJumpVFX: {instanceID: 0}
+  - respawnPoint: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

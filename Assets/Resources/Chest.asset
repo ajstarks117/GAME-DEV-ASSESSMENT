@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4987076d2198c646bc0b8d87ce0d89a, type: 3}
+  m_Name: Chest
+  m_EditorClassIdentifier: 
+  id: Chest
+  entryName: Mimic Chest
+  icon: {fileID: -7380473171639412781, guid: d110e03785c9f134aa4b2ab1d4a7da30, type: 3}
+  description: "A cunning scavenger that disguises itself as a tempting treasure
+    chest. It waits until you approach, then bares rows of teeth and slams you with
+    sudden bites.\nField note: Never trust every chest \u2014 strike from range or
+    bait it open to avoid taking the first hit."

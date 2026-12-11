@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4987076d2198c646bc0b8d87ce0d89a, type: 3}
+  m_Name: NightBorne
+  m_EditorClassIdentifier: 
+  id: NightBorne
+  entryName: Nightborne
+  icon: {fileID: 2681397343029722360, guid: 149baa75cd8e4104ebfbc4257473e88c, type: 3}
+  description: "A lithe shadow-creature spawned from failed memory shards; it fights
+    with a razor blade and murderous precision. If killed while close to its target,
+    it detonates in a final suicide blast \u2014 like assassins taking their prey
+    with them.\nField note: Kill from range or interrupt its approach to prevent
+    the death explosion."

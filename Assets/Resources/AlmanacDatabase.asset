@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4cf89af9edab754fb2f8cdb9745016e, type: 3}
+  m_Name: AlmanacDatabase
+  m_EditorClassIdentifier: 
+  entries:
+  - {fileID: 11400000, guid: 0e1864f695a17e14cbe1329aac70a285, type: 2}
+  - {fileID: 11400000, guid: 87cca43ad9540ec4190db36b58c4b946, type: 2}
+  - {fileID: 11400000, guid: a58f20c0350e2d0438ac26d19b808c7f, type: 2}
+  - {fileID: 11400000, guid: 90448763948afe640ad9e514d01ae93d, type: 2}
+  - {fileID: 11400000, guid: a1defa4c3ff4081418c9fd916cbca780, type: 2}
+  - {fileID: 11400000, guid: cc12e76533b153242b1dac0256ac1255, type: 2}
+  - {fileID: 11400000, guid: dc4db73c2fffdb741ad3ce2efd71418c, type: 2}

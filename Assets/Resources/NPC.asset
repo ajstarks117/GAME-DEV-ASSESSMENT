@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4987076d2198c646bc0b8d87ce0d89a, type: 3}
+  m_Name: NPC
+  m_EditorClassIdentifier: 
+  id: NPC
+  entryName: NPC
+  icon: {fileID: -5245846356653254190, guid: f679ede9d8be9e44c97d2c54f97cc076, type: 3}
+  description: "A battered survivor who trades skill points and small curios in exchange
+    for favors. They remember fragments of the old lab and quietly rewards those
+    who keep moving forward.\nField note: Visit often \u2014 the merchant can grant
+    skill points and vital upgrades when you need them most."
